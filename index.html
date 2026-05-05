@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Secret to Making Him Truly Commit</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #fdf6ee;
+    --rose: #c0626a;
+    --rose-light: #e8a0a6;
+    --dark: #2c1f1f;
+    --muted: #7a6060;
+    --accent: #8b4a52;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background-color: var(--cream);
+    color: var(--dark);
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #2c1f1f 0%, #5a2d34 100%);
+    color: white;
+    padding: 70px 20px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(ellipse at center, rgba(192,98,106,0.15) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: rgba(192,98,106,0.3);
+    border: 1px solid rgba(192,98,106,0.5);
+    color: var(--rose-light);
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 20px;
+    margin-bottom: 28px;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.25;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    animation: fadeUp 0.7s ease both;
+  }
+
+  .hero h1 em {
+    color: var(--rose-light);
+    font-style: italic;
+  }
+
+  .hero p {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.75);
+    max-width: 520px;
+    margin: 0 auto;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  /* Article body */
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 50px 24px;
+  }
+
+  .intro-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-style: italic;
+    color: var(--accent);
+    border-left: 3px solid var(--rose-light);
+    padding-left: 24px;
+    margin-bottom: 36px;
+    line-height: 1.6;
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.55rem;
+    color: var(--dark);
+    margin: 40px 0 14px;
+    font-weight: 700;
+  }
+
+  p {
+    color: #4a3535;
+    margin-bottom: 18px;
+    font-size: 1.02rem;
+  }
+
+  .highlight-box {
+    background: linear-gradient(135deg, #fff0f1, #fde8ea);
+    border-left: 4px solid var(--rose);
+    border-radius: 0 12px 12px 0;
+    padding: 22px 28px;
+    margin: 32px 0;
+  }
+
+  .highlight-box p {
+    margin: 0;
+    font-weight: 400;
+    color: var(--dark);
+  }
+
+  .highlight-box strong {
+    color: var(--rose);
+  }
+
+  /* Signs list */
+  .signs-list {
+    list-style: none;
+    margin: 24px 0 32px;
+  }
+
+  .signs-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 16px;
+    font-size: 1rem;
+    color: #4a3535;
+  }
+
+  .signs-list li::before {
+    content: '♥';
+    color: var(--rose);
+    font-size: 0.85rem;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+
+  /* CTA Section */
+  .cta-section {
+    background: linear-gradient(135deg, #2c1f1f, #5a2d34);
+    color: white;
+    padding: 60px 24px;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    margin: 0 auto 14px;
+    max-width: 560px;
+  }
+
+  .cta-section p {
+    color: rgba(255,255,255,0.7);
+    max-width: 480px;
+    margin: 0 auto 32px;
+    font-size: 1rem;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--rose), #a04850);
+    color: white;
+    text-decoration: none;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    padding: 18px 44px;
+    border-radius: 50px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 8px 30px rgba(192,98,106,0.4);
+  }
+
+  .cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(192,98,106,0.5);
+  }
+
+  .cta-note {
+    margin-top: 16px;
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.4);
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 0.78rem;
+    color: var(--muted);
+    border-top: 1px solid #e8d8d0;
+  }
+
+  footer a { color: var(--muted); text-decoration: underline; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag">Relationship Advice</div>
+  <h1>Why Men Pull Away — And the <em>One Thing</em> That Makes Them Stay</h1>
+  <p>Most women never discover this. The ones who do can't stop talking about it.</p>
+</section>
+
+<!-- ARTICLE -->
+<div class="container">
+
+  <p class="intro-quote">"I did everything right. I was kind, patient, loving. And still he drifted away. Until I understood this one thing."</p>
+
+  <p>If you've ever felt like the harder you try in a relationship, the more distant he becomes — you're not imagining it. And it's not your fault.</p>
+
+  <p>There's a quiet psychological force that drives men in relationships. It has nothing to do with looks, status, or how "perfect" you are. Most relationship advice completely ignores it.</p>
+
+  <h2>What Men Are Actually Searching For</h2>
+
+  <p>Psychologists have studied male relationship behavior for decades. One pattern shows up again and again: men don't just want love — they want to feel <strong>needed in a specific way.</strong></p>
+
+  <p>Not needed for money. Not needed for protection. Something deeper — something almost primal that modern dating has made us forget entirely.</p>
+
+  <div class="highlight-box">
+    <p><strong>When a man feels this specific kind of connection with a woman</strong>, he becomes more present, more attentive, and genuinely motivated to commit — not because he has to, but because he wants to.</p>
+  </div>
+
+  <h2>Signs He's Pulling Away (And Why)</h2>
+
+  <ul class="signs-list">
+    <li>He seems distracted or emotionally unavailable even when you're together</li>
+    <li>He pulls back right when things start feeling close and real</li>
+    <li>He says he cares, but his actions tell a different story</li>
+    <li>You feel like you're always the one putting in more effort</li>
+    <li>He's warm sometimes and cold others — and you can't figure out why</li>
+  </ul>
+
+  <p>These aren't signs that he doesn't care. In most cases, they're signs that something specific is missing — something he can't even put into words himself.</p>
+
+  <h2>The Shift That Changes Everything</h2>
+
+  <p>Once you understand what's really driving his behavior, everything changes. Not because you "fix" him — but because you stop working against his nature and start working with it.</p>
+
+  <p>Women who discover this describe their relationships transforming almost overnight. Men who seemed checked-out suddenly became fully present. Men who avoided commitment started bringing it up on their own.</p>
+
+  <p>It sounds almost too simple. But the psychology behind it is surprisingly well-documented — and it works.</p>
+
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Ready to Understand What He's Really Craving?</h2>
+  <p>A free video explains the full psychology behind this — and exactly how to use it in your relationship.</p>
+  <a href="https://hop.clickbank.net/?affiliate=kartik220k&vendor=hissecret&lp=0" class="cta-btn">Watch the Free Video →</a>
+  <p class="cta-note">No sign-up required &nbsp;·&nbsp; Takes less than 10 minutes</p>
+</section>
+
+<footer>
+  <p>This page contains affiliate links. &nbsp;|&nbsp; <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Disclaimer</a></p>
+</footer>
+
+</body>
+</html>
